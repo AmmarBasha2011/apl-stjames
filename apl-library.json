@@ -3,7 +3,7 @@
  "package": "stjames",
  "version": "1.0.0",
  "title": "مكتبة stjames للغة APL",
- "description": "مكتبة stjames للغة APL. كلمات عربية للغة APL تلف حزمة stjames.",
+ "description": "ترميز بنية الجزيئات والذرات بأسماء عربية: الروابط وملفات mmCIF.",
  "entry": "stjames_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
